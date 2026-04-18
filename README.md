@@ -1,16 +1,31 @@
-## Hi there 👋
+ Hi there 👋 I'm Iqbal
 
-<!--
-**IqbalDev143/IqbalDev143** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Full Stack Developer | React.js • Next.js • Node.js • Python  
+📍 Lahore, Pakistan
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ 🛠 Tech Stack
+
+- React.js
+- Next.js
+- Node.js
+- MongoDB
+- Python
+- Express.js
+
+---
+
+🔥 What I Do
+- Build custom websites & web apps
+- Create modern responsive UI
+- Develop backend APIs
+- Build full MERN stack apps
+- Turn ideas into real products
+
+---
+
+ 📫 Connect With Me
+- Email: iqbalsharif143143gmail.com
+
+⭐ Always learning & building new things
