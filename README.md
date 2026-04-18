@@ -14,7 +14,7 @@
 
 ---
 
-##🔥 What I Do
+## 🔥 What I Do
 - Build custom websites & web apps
 - Create modern responsive UI
 - Develop backend APIs
